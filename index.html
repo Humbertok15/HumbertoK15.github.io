@@ -1,80 +1,234 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>CSS Crusher - Home</title>
-  <link rel="stylesheet" href="styles.css"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Humberto Kentish - Computer Science student and aspiring software developer.">
+    <title>Humberto Kentish | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="body-class">
 
-  <header class="header-class">
-    <h1 class="title-class">CSS Crusher</h1>
-    <nav class="nav-class">
-      <a href="#" class="nav-link-class">Home</a> |
-      <a href="#" class="nav-link-class">About</a> |
-      <a href="#" class="nav-link-class">Gallery</a> |
-      <a href="#" class="nav-link-class">Contact</a>
-    </nav>
-  </header>
+<body>
 
-  <section class="hero-section-class">
-    <h2 class="section-title-class">Welcome to CSS Crusher's Homepage!</h2>
-    <p class="text-class">CSS Crusher is here to save the web from bad styles! With the power to manipulate CSS at will, CSS Crusher ensures every website is visually stunning.</p>
-    <img src="https://media.istockphoto.com/id/1360219351/photo/female-superhero-in-suit-standing-on-rooftop-with-sparks-radiating-from-hands.jpg?s=1024x1024&w=is&k=20&c=zd_jNIPuRS_f5YhQb1Y8yCS39DUNI8YXLKuX61fwFPs=" alt="CSS Crusher" class="image-class">
-  </section>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">HK<span>.</span></a>
 
-  <section class="origin-section-class">
-    <h2 class="section-title-class">Origins of CSS Crusher</h2>
-    <p class="text-class">In the deepest depths of the server world, where binary reigns supreme, CSS Crusher discovered the powerful language of CSS. Since then, they have been crusading against unstyled and poorly styled websites, championing aesthetic design and user-friendly interfaces.</p>
-  </section>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <section class="testimonial-section-class">
-    <h2 class="section-title-class">Testimonials</h2>
-    <blockquote class="blockquote-class">
-      <p class="text-class">"CSS Crusher saved my website from the brink of blandness! I can't thank them enough!"</p>
-      <cite class="cite-class">- Happy Client</cite>
-    </blockquote>
-    <blockquote class="blockquote-class">
-      <p class="text-class">"I never realized how much my website's design was pushing users away until CSS Crusher came along and turned things around!"</p>
-      <cite class="cite-class">- Satisfied Customer</cite>
-    </blockquote>
-  </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="intro">HELLO, MY NAME IS</p>
+                <h1>Humberto <span>Kentish</span></h1>
+                <h2>Computer Science Student & Aspiring Developer</h2>
+                <p class="hero-description">
+                    I enjoy building applications, learning new technologies,
+                    and solving problems through programming.
+                </p>
 
-  <section class="faq-section-class">
-    <h2 class="section-title-class">Frequently Asked Questions</h2>
-    <div class="faq-class">
-      <h3 class="faq-question-class">How do I contact CSS Crusher?</h3>
-      <p class="text-class">Use the contact form below to reach out!</p>
-    </div>
-    <div class="faq-class">
-      <h3 class="faq-question-class">What services does CSS Crusher provide?</h3>
-      <p class="text-class">CSS Crusher offers CSS reviews, debugging, and redesigns. They're also available for workshops and team trainings.</p>
-    </div>
-  </section>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+            </div>
+        </section>
 
-  <section class="newsletter-section-class">
-    <h2 class="section-title-class">Sign Up for Our Newsletter</h2>
-    <form class="form-class">
-      <label for="newsletter-email" class="label-class">Email:</label><br>
-      <input type="email" id="newsletter-email" name="newsletter-email" class="input-class"><br>
-      <input type="submit" value="Sign Up" class="button-class">
-    </form>
-  </section>
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p>GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
 
-  <section class="contact-section-class">
-    <h2 class="section-title-class">Contact CSS Crusher</h2>
-    <p class="text-class">Need help with your website's CSS? Contact CSS Crusher today!</p>
-    <form class="form-class">
-      <label for="name" class="label-class">Name:</label><br>
-      <input type="text" id="name" name="name" class="input-class"><br>
-      <label for="email" class="label-class">Email:</label><br>
-      <input type="email" id="email" name="email" class="input-class"><br>
-      <input type="submit" value="Submit" class="button-class">
-    </form>
-  </section>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a Computer Science student at Oklahoma Wesleyan
+                        University, expected to graduate in May 2027.
+                        I am interested in software development and web
+                        technologies.
+                    </p>
 
-  <footer class="footer-class">
-    <p class="text-class">© 2023 by CSS Crusher. All rights reserved.</p>
-  </footer>
+                    <p>
+                        I enjoy learning how applications are created and
+                        finding ways to use technology to solve everyday
+                        problems. Through my coursework, I have gained
+                        experience working with programming languages,
+                        frameworks, APIs, and databases.
+                    </p>
+
+                    <p>
+                        Outside of programming, I enjoy basketball, video
+                        games, and spending time with people who are important
+                        to me. Being a student-athlete has also helped me
+                        develop teamwork, discipline, and leadership skills.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Education</h3>
+                    <p><strong>Oklahoma Wesleyan University</strong></p>
+                    <p>Computer Science</p>
+                    <p>Expected Graduation: May 2027</p>
+                    <p>GPA: 3.5 / 4.0</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p>WHAT I WORK WITH</p>
+                <h2>My Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>JavaScript, HTML, CSS, SQL</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Frameworks & Backend</h3>
+                    <p>React, Node.js, Express</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Developer Tools</h3>
+                    <p>Git, GitHub, Visual Studio Code</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Technical Knowledge</h3>
+                    <p>REST APIs, Authentication, Web Development</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p>MY RECENT WORK</p>
+                <h2>Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <h3>Student Course & Assignment Tracker</h3>
+                    <p>
+                        A web application designed to help students organize
+                        their courses and assignments. Built with React and
+                        JavaScript. The project includes an authentication
+                        system, with additional security, testing, and
+                        deployment work still in progress.
+                    </p>
+                    <a href="https://github.com/Humbertok15/Final-Project-Part-2-MVP"
+                       target="_blank" rel="noopener noreferrer">
+                        View GitHub Repository →
+                    </a>
+                    <span class="project-status">In Progress</span>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <h3>Pong Game</h3>
+                    <p>
+                        A programming project based on the classic Pong game.
+                        It helped me practice programming logic, game
+                        mechanics, and problem-solving.
+                    </p>
+                    <a href="https://github.com/Humbertok15"
+                       target="_blank" rel="noopener noreferrer">
+                        View GitHub Profile →
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <h3>More Projects</h3>
+                    <p>
+                        I continue working on programming assignments and
+                        personal projects to improve my development skills
+                        and learn new technologies.
+                    </p>
+                    <a href="https://github.com/Humbertok15"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore My GitHub →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience-section">
+            <div class="section-heading">
+                <p>MY BACKGROUND</p>
+                <h2>Experience & Activities</h2>
+            </div>
+
+            <div class="experience-card">
+                <h3>Student-Athlete</h3>
+                <p>Oklahoma Wesleyan University</p>
+                <p>
+                    Developed teamwork, communication, discipline, and
+                    leadership through college basketball.
+                </p>
+            </div>
+
+            <div class="experience-card">
+                <h3>Cashier</h3>
+                <p>Chick-fil-A</p>
+                <p>
+                    Gained experience in customer service, communication,
+                    and working as part of a team.
+                </p>
+            </div>
+
+            <div class="experience-card">
+                <h3>Dean's List</h3>
+                <p>Oklahoma Wesleyan University</p>
+                <p>Academic recognition for college performance.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p>LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <p>
+                I am always interested in learning, connecting with other
+                developers, and exploring new opportunities.
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:misterboom339@gmail.com">Email Me</a>
+
+                <a href="https://www.linkedin.com/in/humberto-kentishokwu"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                <a href="https://github.com/Humbertok15"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+
+            <a href="Humberto_Kentish_Resume.pdf"
+               class="btn primary-btn resume-btn" target="_blank">
+                View My Resume
+            </a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Humberto Kentish. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
